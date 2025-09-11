@@ -1,0 +1,11 @@
+Git commands for push files or code in git repo
+
+git init
+git add filename
+girt add. (all file in folder)
+git commit -m "message"
+git branch -M main ( make main branch)
+git remote -v 
+git remote add origin "repo link"
+git push origin "branch"
+
